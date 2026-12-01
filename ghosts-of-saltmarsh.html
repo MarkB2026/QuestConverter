@@ -3,16 +3,66 @@
 /* Responsive screenshot gallery: three columns desktop, two tablet, one phone. */
 .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;align-items:stretch}.gallery figure{margin:0;min-width:0;background:var(--panel);border:1px solid var(--border);border-radius:10px;overflow:hidden}.gallery a{display:block;text-decoration:none;color:inherit}.gallery a:hover img{filter:brightness(1.08)}.gallery a:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}.gallery img{display:block;width:100%;aspect-ratio:16 / 9;object-fit:cover;object-position:top center;background:#101820}.gallery figcaption{padding:12px 14px 16px}.gallery figcaption strong{display:block;color:var(--gold);font:700 17px Georgia,serif;line-height:1.3;margin:0 0 7px}.gallery figcaption span{display:block;color:var(--muted);font-size:13px;line-height:1.5}.gallery-hint{font-size:14px;margin-top:-6px;margin-bottom:17px}
 @media(max-width:980px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:720px){main{padding:22px 15px 40px}.top-inner{padding:12px 15px}.toplinks{gap:10px}.detail{grid-template-columns:1fr}.cover-side{max-width:200px;margin:auto;order:-1}.cols,.chapters,.steps{grid-template-columns:1fr}}@media(max-width:560px){.gallery{grid-template-columns:1fr}}@media(max-width:460px){.toplinks{display:none}}
+
+/* Gallery lightbox: in-page viewing with a clear close control. */
+.gallery a{display:block;color:inherit;text-decoration:none}
+.gallery a:hover img{filter:brightness(1.06)}
+.gallery a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.gallery-lightbox{width:min(96vw,1500px);max-width:96vw;max-height:94vh;
+  border:1px solid #76818b;border-radius:12px;padding:0;background:#111b23;color:#f4ead9;
+  box-shadow:0 22px 90px #000c;overflow:auto}
+.gallery-lightbox::backdrop{background:rgba(0,0,0,.87)}
+.gallery-lightbox-header{position:sticky;top:0;z-index:1;background:#18232e;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:10px 16px;border-bottom:1px solid #46515a}
+.gallery-lightbox-title{font:700 17px Georgia,serif;color:var(--gold)}
+.gallery-lightbox-close{border:1px solid #9da9af;border-radius:8px;background:#354650;
+ color:white;font:600 16px system-ui;padding:8px 14px;cursor:pointer}
+.gallery-lightbox-close:hover,.gallery-lightbox-close:focus-visible{background:#536b78;outline:2px solid var(--gold)}
+.gallery-lightbox img{display:block;max-width:100%;height:auto;max-height:calc(94vh - 110px);
+ object-fit:contain;margin:0 auto}
+.gallery-lightbox-caption{margin:0;padding:10px 16px 14px;color:#c5d1d9;font-size:14px}
 </style></head><body><header class="topbar"><div class="top-inner"><a class="wordmark" href="index.html">TurnkeyQuests</a><nav class="toplinks"><a href="index.html#adventures">Adventures</a><a href="index.html#difference">Our Approach</a><a href="compare-vtts.html">Why Not a VTT?</a></nav></div></header><main><a class="back" href="index.html#adventures">← All Adventures</a><section class="detail"><div><span class="tag">Finished edition in preparation</span><h1>Ghosts of Saltmarsh</h1><p>D&amp;D 5th Edition · All seven adventures, eight chapters and 29 original maps are available in the full-campaign beta. Explore Saltmarsh, ships, island ruins, underwater fortresses and more. The complete campaign is available in beta, with no adventure-content restrictions.</p><p>Designed for traditional tabletop roleplaying, with prepared locations and encounters, exploration tools, and an optional integrated AI Dungeon Master for solo or multiplayer play.</p></div><div class="cover-side"><img class="cover" src="gallery/covers/ghosts-of-saltmarsh.webp" alt="Ghosts of Saltmarsh cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="image-fallback">Ghosts of Saltmarsh</div></div></section><section class="panel goldpanel"><h2>The Complete Ghosts of Saltmarsh Campaign</h2><p><strong>Seven adventures · Eight chapters · 29 original maps</strong></p><p>Explore Saltmarsh, the Haunted House, the Sea Ghost, Danger at Dunwater, Salvage Operation, Isle of the Abbey, The Final Enemy, Tammeraut’s Fate and The Styes.</p><p>The prepared campaign framework includes the maps and interactive locations across all eight chapters.</p></section>
 <h2>Adventure Gallery</h2><p class="gallery-hint">Screenshots from the working desktop beta. Select a thumbnail to view the full image.</p>
 <div class="gallery">
-  <figure><a href="gallery/saltmarsh/saltmarsh-overview-town-dm-panel.webp" target="_blank" rel="noopener"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-overview-town-dm-panel.webp" alt="Saltmarsh town map with markers and DM activity panel"><figcaption><strong>Explore Saltmarsh</strong><span>Interactive town map, numbered locations and Oracle tools.</span></figcaption></a></figure>
-  <figure><a href="gallery/saltmarsh/saltmarsh-character-selection.webp" target="_blank" rel="noopener"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-character-selection.webp" alt="Animated character portrait selection screen"><figcaption><strong>Character Selection</strong><span>Build a party of animated adventurers and assign player or NPC roles.</span></figcaption></a></figure>
-  <figure><a href="gallery/saltmarsh/saltmarsh-haunted-house-ground-floor-entrance-hall.webp" target="_blank" rel="noopener"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-haunted-house-ground-floor-entrance-hall.webp" alt="Haunted House ground-floor map and entrance hall description"><figcaption><strong>Haunted House Exploration</strong><span>Room-by-room dungeon maps with keyed descriptions and navigation.</span></figcaption></a></figure>
-  <figure><a href="gallery/saltmarsh/saltmarsh-campaign-adventures-unlocked.webp" target="_blank" rel="noopener"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-campaign-adventures-unlocked.webp" alt="Saltmarsh campaign adventures selection window"><figcaption><strong>Campaign Adventures</strong><span>Browse chapters and explore adventure progression.</span></figcaption></a></figure>
-  <figure><a href="gallery/saltmarsh/saltmarsh-region-map.webp" target="_blank" rel="noopener"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-region-map.webp" alt="Saltmarsh and environs regional map"><figcaption><strong>Regional Exploration</strong><span>Travel from Saltmarsh across the region to nearby adventure sites.</span></figcaption></a></figure>
-  <figure><a href="gallery/saltmarsh/saltmarsh-dm-notes-location-view.webp" target="_blank" rel="noopener"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-dm-notes-location-view.webp" alt="Private DM notes for a keyed Saltmarsh town location"><figcaption><strong>Private DM Notes</strong><span>Keyed module references and behind-the-screen information for the host.</span></figcaption></a></figure>
-  <figure><a href="gallery/saltmarsh/saltmarsh-multiplayer-host-session.webp" target="_blank" rel="noopener"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-multiplayer-host-session.webp" alt="Multiplayer hosting panel and session controls"><figcaption><strong>Multiplayer Hosting</strong><span>Host a shared session, invite players and manage the party.</span></figcaption></a></figure>
-  <figure><a href="gallery/saltmarsh/saltmarsh-ai-dm-location-answer.webp" target="_blank" rel="noopener"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-ai-dm-location-answer.webp" alt="AI Dungeon Master responding to a question about the current location"><figcaption><strong>AI Dungeon Master</strong><span>Ask questions and receive location-aware responses during play.</span></figcaption></a></figure>
+  <figure><a href="gallery/saltmarsh/saltmarsh-overview-town-dm-panel.webp"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-overview-town-dm-panel.webp" alt="Saltmarsh town map with markers and DM activity panel"><figcaption><strong>Explore Saltmarsh</strong><span>Interactive town map, numbered locations and Oracle tools.</span></figcaption></a></figure>
+  <figure><a href="gallery/saltmarsh/saltmarsh-character-selection.webp"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-character-selection.webp" alt="Animated character portrait selection screen"><figcaption><strong>Character Selection</strong><span>Build a party of animated adventurers and assign player or NPC roles.</span></figcaption></a></figure>
+  <figure><a href="gallery/saltmarsh/saltmarsh-haunted-house-ground-floor-entrance-hall.webp"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-haunted-house-ground-floor-entrance-hall.webp" alt="Haunted House ground-floor map and entrance hall description"><figcaption><strong>Haunted House Exploration</strong><span>Room-by-room dungeon maps with keyed descriptions and navigation.</span></figcaption></a></figure>
+  <figure><a href="gallery/saltmarsh/saltmarsh-campaign-adventures-unlocked.webp"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-campaign-adventures-unlocked.webp" alt="Saltmarsh campaign adventures selection window"><figcaption><strong>Campaign Adventures</strong><span>Browse chapters and explore adventure progression.</span></figcaption></a></figure>
+  <figure><a href="gallery/saltmarsh/saltmarsh-region-map.webp"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-region-map.webp" alt="Saltmarsh and environs regional map"><figcaption><strong>Regional Exploration</strong><span>Travel from Saltmarsh across the region to nearby adventure sites.</span></figcaption></a></figure>
+  <figure><a href="gallery/saltmarsh/saltmarsh-dm-notes-location-view.webp"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-dm-notes-location-view.webp" alt="Private DM notes for a keyed Saltmarsh town location"><figcaption><strong>Private DM Notes</strong><span>Keyed module references and behind-the-screen information for the host.</span></figcaption></a></figure>
+  <figure><a href="gallery/saltmarsh/saltmarsh-multiplayer-host-session.webp"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-multiplayer-host-session.webp" alt="Multiplayer hosting panel and session controls"><figcaption><strong>Multiplayer Hosting</strong><span>Host a shared session, invite players and manage the party.</span></figcaption></a></figure>
+  <figure><a href="gallery/saltmarsh/saltmarsh-ai-dm-location-answer.webp"><img loading="lazy" src="gallery/saltmarsh/saltmarsh-ai-dm-location-answer.webp" alt="AI Dungeon Master responding to a question about the current location"><figcaption><strong>AI Dungeon Master</strong><span>Ask questions and receive location-aware responses during play.</span></figcaption></a></figure>
 </div>
-<section class="panel purplepanel"><h2>One Adventure. Play Your Way.</h2><div class="cols"><div><h3>Human DM or Integrated AI DM</h3><p>Preserve the original tabletop experience with your own Dungeon Master, or use the optional module-aware AI DM for narrative responses and NPC interactions.</p></div><div><h3>Solo or Multiplayer</h3><p>Explore alone or host friends over your local network or the internet with a shareable session link. All players can share the same AI DM.</p></div></div></section><p class="notice">Preview only: the new finished edition is not yet published. The current public beta installers require PDF import; they are not linked here as finished adventures. Original published D&amp;D materials require appropriate distribution rights.</p></main><footer>TurnkeyQuests · Independent tabletop RPG adventure software · Not affiliated with Wizards of the Coast.</footer></body></html>
+<section class="panel purplepanel"><h2>One Adventure. Play Your Way.</h2><div class="cols"><div><h3>Human DM or Integrated AI DM</h3><p>Preserve the original tabletop experience with your own Dungeon Master, or use the optional module-aware AI DM for narrative responses and NPC interactions.</p></div><div><h3>Solo or Multiplayer</h3><p>Explore alone or host friends over your local network or the internet with a shareable session link. All players can share the same AI DM.</p></div></div></section><p class="notice">Preview only: the new finished edition is not yet published. The current public beta installers require PDF import; they are not linked here as finished adventures. Original published D&amp;D materials require appropriate distribution rights.</p>
+<dialog id="gallery-lightbox" class="gallery-lightbox" aria-labelledby="gallery-lightbox-title">
+ <div class="gallery-lightbox-header"><span id="gallery-lightbox-title" class="gallery-lightbox-title">Gallery image</span>
+ <button type="button" class="gallery-lightbox-close" id="gallery-lightbox-close" aria-label="Close enlarged image">✕ Close</button></div>
+ <img id="gallery-lightbox-image" alt="">
+ <p class="gallery-lightbox-caption" id="gallery-lightbox-caption"></p>
+</dialog>
+<script>
+(()=>{
+ const dlg=document.getElementById('gallery-lightbox');
+ const image=document.getElementById('gallery-lightbox-image');
+ const title=document.getElementById('gallery-lightbox-title');
+ const caption=document.getElementById('gallery-lightbox-caption');
+ const close=document.getElementById('gallery-lightbox-close');
+ for(const anchor of document.querySelectorAll('.gallery figure a')){
+  anchor.addEventListener('click',e=>{
+   if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+   e.preventDefault();
+   const thumb=anchor.querySelector('img');
+   title.textContent=anchor.querySelector('figcaption strong')?.textContent||'Gallery image';
+   caption.textContent=anchor.querySelector('figcaption span')?.textContent||'';
+   image.src=anchor.getAttribute('href');
+   image.alt=thumb?.alt||title.textContent;
+   dlg.showModal();
+  });
+ }
+ close.addEventListener('click',()=>dlg.close());
+ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+ dlg.addEventListener('close',()=>image.removeAttribute('src'));
+})();
+</script>
+</main><footer>TurnkeyQuests · Independent tabletop RPG adventure software · Not affiliated with Wizards of the Coast.</footer></body></html>
