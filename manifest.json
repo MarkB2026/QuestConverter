@@ -1,0 +1,100 @@
+[
+  {
+    "name": "barovia-overview",
+    "label": "Lands of Barovia",
+    "description": "Interactive region and village landmarks",
+    "path": "gallery/ravenloft/barovia-overview.webp",
+    "size": 46476
+  },
+  {
+    "name": "multiplayer-host",
+    "label": "Multiplayer sessions",
+    "description": "Host controls, invitations and party management",
+    "path": "gallery/ravenloft/multiplayer-host.webp",
+    "size": 56120
+  },
+  {
+    "name": "ai-dungeon-master",
+    "label": "Module-aware AI Dungeon Master",
+    "description": "Conversational narration linked to keyed locations",
+    "path": "gallery/ravenloft/ai-dungeon-master.webp",
+    "size": 56076
+  },
+  {
+    "name": "barovia-gates",
+    "label": "Module-linked locations",
+    "description": "Original keyed descriptions and source references",
+    "path": "gallery/ravenloft/barovia-gates.webp",
+    "size": 67202
+  },
+  {
+    "name": "all-castle-floors",
+    "label": "Every castle floor mapped",
+    "description": "An interactive level gallery covering Maps 2–12",
+    "path": "gallery/ravenloft/all-castle-floors.webp",
+    "size": 65282
+  },
+  {
+    "name": "k8-scene",
+    "label": "Room scenes and narration",
+    "description": "Illustrated keyed rooms in Castle Ravenloft",
+    "path": "gallery/ravenloft/k8-scene.webp",
+    "size": 39674
+  },
+  {
+    "name": "three-quarter-view",
+    "label": "Three-quarter exploration",
+    "description": "Party portraits in the angled 3D castle view",
+    "path": "gallery/ravenloft/three-quarter-view.webp",
+    "size": 37658
+  },
+  {
+    "name": "birds-eye-view",
+    "label": "Bird’s-eye view",
+    "description": "Move the party in overhead castle exploration",
+    "path": "gallery/ravenloft/birds-eye-view.webp",
+    "size": 80282
+  },
+  {
+    "name": "first-person-view",
+    "label": "First-person exploration",
+    "description": "Explore Ravenloft from the adventurer’s viewpoint",
+    "path": "gallery/ravenloft/first-person-view.webp",
+    "size": 67072
+  },
+  {
+    "name": "lower-spires",
+    "label": "The castle’s spires",
+    "description": "Interactive floor selection, maps and party control",
+    "path": "gallery/ravenloft/lower-spires.webp",
+    "size": 69276
+  },
+  {
+    "name": "encounter-manager",
+    "label": "Encounters and Oracle",
+    "description": "Room encounters, rolls and time-based checks",
+    "path": "gallery/ravenloft/encounter-manager.webp",
+    "size": 64592
+  },
+  {
+    "name": "monster-gallery",
+    "label": "Ravenloft creature gallery",
+    "description": "Animated monsters and creature reference library",
+    "path": "gallery/ravenloft/monster-gallery.webp",
+    "size": 78180
+  },
+  {
+    "name": "ghost-encounter",
+    "label": "Encounter scene",
+    "description": "Atmospheric spectral encounters inside the castle",
+    "path": "gallery/ravenloft/ghost-encounter.webp",
+    "size": 25236
+  },
+  {
+    "name": "spectre-encounter",
+    "label": "Creature encounters",
+    "description": "Monsters appear as part of the illustrated adventure",
+    "path": "gallery/ravenloft/spectre-encounter.webp",
+    "size": 25512
+  }
+]
